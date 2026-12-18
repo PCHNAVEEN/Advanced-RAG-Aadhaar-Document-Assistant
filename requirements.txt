@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+pypdf
+pdfplumber
+sentence-transformers
+faiss-cpu
+rank-bm25
+transformers
+torch
+sentencepiece
